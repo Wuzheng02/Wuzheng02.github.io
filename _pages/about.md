@@ -22,6 +22,10 @@ WXG.
 如果您对我的研究方向感兴趣，欢迎与我联系、探讨合作可能性。尤其欢迎有意向选择Zhuosheng
 Zhang老师作为导师的本科生或上海交通大学的校内本科生进行科研实习与合作。
 
+Lately, I’ve been wondering what we can measure to tell whether a foundation model or an agent is getting better in the ways that matter from one version to the next.
+
+最近我在思考，基础模型或智能体每迭代一个版本，我们该衡量什么，才能判断它的能力是否真的在朝我们期望的方向提升？
+
 ## Education
 
 <div class="experience-list">
