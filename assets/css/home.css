@@ -1,0 +1,309 @@
+/* The homepage uses the same layout and theme switch as the rest of the site. */
+:root {
+  --home-ink: #222c34;
+  --home-secondary: #53616b;
+  --home-link: #285778;
+  --home-rule: #ccd5d8;
+  --home-paper: #fcfbf8;
+  --home-serif: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia,
+    "Songti SC", "Noto Serif CJK SC", serif;
+  --global-bg-color: var(--home-paper);
+  --global-text-color: var(--home-ink);
+}
+
+html[data-theme="dark"] {
+  --home-ink: #edece5;
+  --home-secondary: #bdc8cd;
+  --home-link: #a5cbe1;
+  --home-rule: #48555c;
+  --home-paper: #22292d;
+  --global-bg-color: var(--home-paper);
+  --global-text-color: var(--home-ink);
+  --global-footer-bg-color: var(--home-paper);
+}
+
+.masthead {
+  border-bottom: 1px solid var(--home-rule);
+  box-shadow: none;
+}
+
+.masthead__inner-wrap,
+#main {
+  max-width: 1160px;
+  padding-inline: clamp(20px, 4vw, 52px);
+}
+
+.greedy-nav .masthead__menu-item--lg a,
+.sidebar .author__name,
+.page__title,
+.page__content h2,
+.page__content .publication-title {
+  font-family: var(--home-serif);
+  color: var(--home-ink);
+}
+
+.greedy-nav .masthead__menu-item--lg a {
+  margin-left: 0;
+  font-size: 1.15rem;
+  letter-spacing: -.025em;
+}
+
+.sidebar .author__name {
+  font-size: 1.45rem;
+  line-height: 1.15;
+}
+
+.sidebar .author__bio,
+.sidebar .author__urls a {
+  color: var(--home-secondary);
+}
+
+.page__title {
+  font-size: clamp(2.15rem, 4vw, 3rem);
+  font-weight: 500;
+  letter-spacing: -.045em;
+  line-height: 1.08;
+  margin-bottom: .5em;
+}
+
+.page__content {
+  font-size: 1rem;
+}
+
+.page__content > p {
+  max-width: 72ch;
+  margin: 0 0 .9em;
+  line-height: 1.65;
+}
+
+.page__content strong {
+  color: var(--home-ink);
+}
+
+.page__content a,
+.page__content a:visited {
+  color: var(--home-link);
+  text-underline-offset: .15em;
+}
+
+.page__content > .research-question {
+  margin: 0;
+  border-left: 2px solid var(--home-link);
+  padding-left: 1rem;
+}
+
+.page__content > .research-question:lang(en) {
+  margin-top: 1.35rem;
+  padding-bottom: .35rem;
+  font-family: var(--home-serif);
+  font-size: 1.12em;
+  line-height: 1.45;
+}
+
+.page__content > .research-question:lang(zh) {
+  color: var(--home-secondary);
+  font-size: .95em;
+}
+
+.page__content h2 {
+  display: flex;
+  align-items: baseline;
+  gap: .7em;
+  margin: 1.6em 0 .6em;
+  padding: 0;
+  border: 0;
+  font-size: clamp(1.55rem, 3vw, 2rem);
+  font-weight: 500;
+  letter-spacing: -.035em;
+}
+
+.page__content h2::after {
+  content: "";
+  flex: 1;
+  align-self: center;
+  border-top: 1px solid var(--home-rule);
+}
+
+.page__content .experience-list {
+  gap: 0;
+  margin: 0;
+}
+
+.page__content .experience-card {
+  padding: .7rem 0;
+  background: transparent;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+}
+
+.page__content .experience-card + .experience-card,
+.page__content .publication-item + .publication-item {
+  border-top: 1px solid var(--home-rule);
+}
+
+.page__content .experience-heading strong,
+.page__content .publication-authors strong {
+  color: var(--home-ink);
+}
+
+.page__content .experience-heading time {
+  color: var(--home-secondary);
+  font-size: .82rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.page__content .experience-card p,
+.page__content .experience-note,
+.page__content .publication-note,
+.page__content .publication-authors {
+  color: var(--home-secondary);
+}
+
+.page__content .experience-card p {
+  margin-top: .22em;
+  font-size: .9em;
+}
+
+.page__content .experience-logo {
+  height: 1.05rem;
+}
+
+.page__content .brand-mark {
+  color: var(--home-secondary);
+  border: 0;
+  padding: 0;
+  font-weight: 500;
+}
+
+.page__content .publication-list {
+  margin-top: 0;
+}
+
+.page__content .publication-item {
+  padding: .95rem 0;
+  border: 0;
+}
+
+.page__content .publication-item:first-child {
+  border-top: 0;
+}
+
+.page__content .publication-title {
+  font-size: 1.23em;
+  font-weight: 600;
+  letter-spacing: -.015em;
+  line-height: 1.28;
+}
+
+.page__content .publication-authors {
+  margin-bottom: .22rem;
+  line-height: 1.55;
+}
+
+.page__content .publication-venue {
+  color: var(--home-link);
+  padding: 0;
+  background: transparent;
+  border: 0;
+  font-size: .84em;
+}
+
+.page__content .publication-extra {
+  color: var(--home-secondary);
+}
+
+.page__content .publication-links {
+  gap: .12rem;
+}
+
+.page__content .publication-link {
+  background: transparent;
+  border: 0;
+  color: var(--home-link);
+  width: 1.75rem;
+  height: 1.75rem;
+}
+
+.page__content .publication-link:is(:hover, :focus-visible) {
+  background: var(--home-link);
+  color: var(--home-paper);
+  transform: none;
+}
+
+@media (min-width: 1024px) {
+  #main {
+    display: grid;
+    grid-template-columns: 205px minmax(0, 1fr);
+    gap: clamp(40px, 5vw, 72px);
+    margin-top: 2.5rem;
+  }
+
+  #main::after { display: none; }
+
+  #main > .sidebar {
+    position: sticky;
+    top: 90px;
+    align-self: start;
+    width: auto;
+    height: auto;
+    max-height: calc(100vh - 100px);
+    padding: 0;
+    /* The theme script offsets its fixed sidebar with inline padding. */
+    padding-top: 0 !important;
+    margin: 0;
+  }
+
+  #main > .page {
+    width: auto;
+    min-width: 0;
+    padding: 0;
+    margin: 0;
+  }
+
+  .author__avatar img {
+    width: 158px;
+    height: 194px;
+    object-fit: cover;
+    object-position: center 30%;
+    border: 0;
+    border-radius: 3px;
+    padding: 0;
+  }
+}
+
+@media (max-width: 1023px) {
+  #main { margin-top: 1.25rem; }
+
+  .sidebar {
+    margin: 0 0 1.45rem;
+    padding-bottom: 1rem;
+    border-bottom: 1px solid var(--home-rule);
+  }
+
+  .author__avatar,
+  .author__avatar img {
+    width: 44px;
+    height: 44px;
+  }
+
+  .author__avatar img {
+    object-fit: cover;
+    object-position: center 25%;
+  }
+
+  .sidebar .author__name { font-size: 1.12rem; }
+}
+
+@media (max-width: 600px) {
+  .page__content .brand-marks {
+    display: flex;
+    width: fit-content;
+    max-width: 100%;
+  }
+
+  .page__content .publication-link {
+    width: 2.25rem;
+    height: 2.25rem;
+  }
+}
