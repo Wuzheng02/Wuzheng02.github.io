@@ -32,12 +32,12 @@ Lately, I’ve been wondering what we can measure to tell whether a foundation m
 
 <div class="experience-list">
 <article class="experience-card">
-<div class="experience-heading"><strong>B.Eng. in Computer Science</strong><time>Sept. 2021 – June 2025</time></div>
-<p>Shanghai Jiao Tong University <span class="experience-note">Supervisor: Prof. Zhuosheng Zhang</span></p>
+<div class="experience-heading"><strong>Bachelor of Engineering</strong><time>Sept. 2021 – June 2025</time></div>
+<p>School of Computer Science, Shanghai Jiao Tong University <span class="experience-note">Supervisor: Prof. Zhuosheng Zhang</span></p>
 </article>
 <article class="experience-card">
-<div class="experience-heading"><strong>M.Eng. in Computer Science</strong><time>Sept. 2025 – Present</time></div>
-<p>Shanghai Jiao Tong University <span class="experience-note">Supervisor: Prof. Zhuosheng Zhang</span></p>
+<div class="experience-heading"><strong>Master’s Student</strong><time>Sept. 2025 – Present</time></div>
+<p>School of Computer Science, Shanghai Jiao Tong University <span class="experience-note">Supervisor: Prof. Zhuosheng Zhang</span></p>
 </article>
 </div>
 
