@@ -60,13 +60,13 @@ Lately, I’ve been wondering what we can measure to tell whether a foundation m
 
 ## Awards & Honors
 
-**National Scholarship**, 2026 (top 0.2% nationwide)
+**National Scholarship**, 2026
 
 **Best Bachelor Thesis**, 2025 (top 1% in SJTU)
 
-**National Scholarship**, 2024 (top 0.2% nationwide)
+**National Scholarship**, 2024
 
-**National Scholarship**, 2022 (top 0.2% nationwide)
+**National Scholarship**, 2022
 
 ## Publications
 <p class="publication-note">* Equal contribution · # Corresponding author.</p>
