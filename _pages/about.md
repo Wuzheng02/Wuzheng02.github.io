@@ -50,7 +50,7 @@ Lately, I’ve been wondering what we can measure to tell whether a foundation m
 </article>
 <article class="experience-card">
 <div class="experience-heading"><strong>General Agent Team · LongCat Foundation Model · Meituan</strong><time>Jan. 2026 – Sept. 2026</time></div>
-<p>Meituan <span class="brand-marks"><img class="experience-logo logo-meituan" src="https://upload.wikimedia.org/wikipedia/commons/6/61/Meituan_English_Logo.png" alt="Meituan" loading="lazy"><img class="experience-logo logo-longcat" src="https://s3plus.meituan.net/aigc-media-resources/longcat/big-cat-logo.png" alt="LongCat" loading="lazy"></span></p>
+<p>Meituan <span class="brand-marks"><img class="experience-logo logo-meituan" src="{{ "/images/meituan.png" | relative_url }}" alt="Meituan" loading="lazy"><img class="experience-logo logo-longcat" src="https://s3plus.meituan.net/aigc-media-resources/longcat/big-cat-logo.png" alt="LongCat" loading="lazy"></span></p>
 </article>
 <article class="experience-card">
 <div class="experience-heading"><strong>Topology Lab · OPPO Research Institute</strong><time>June 2025 – Jan. 2026</time></div>
