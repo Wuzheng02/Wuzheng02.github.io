@@ -289,6 +289,7 @@ html[data-theme="dark"] {
 
   .author__avatar img {
     object-fit: cover;
+    object-view-box: inset(20% 43% 43% 12%);
     object-position: center 25%;
   }
 
