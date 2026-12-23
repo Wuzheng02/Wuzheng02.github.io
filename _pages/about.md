@@ -28,8 +28,8 @@ Lately, I’ve been wondering what we can measure to tell whether a foundation m
 最近我在思考，基础模型或智能体每迭代一个版本，我们该衡量什么，才能判断它的能力是否真的在朝我们期望的方向提升？
 {: .research-question lang="zh-CN"}
 
-<img class="chess-piece" src="{{ '/images/red-general.svg' | relative_url }}" alt="🩠"> I’m also a Chinese chess enthusiast and play at roughly the county level.<br>
-📖 I’m currently reading *Guns, Germs, and Steel*.
+<span class="interest-icon"><img src="{{ '/images/red-general.svg' | relative_url }}" alt="🩠"></span> I’m also a Chinese chess enthusiast and play at roughly the county level.<br>
+<span class="interest-icon">📖</span> I’m currently reading *Guns, Germs, and Steel*.
 
 ## Education
 

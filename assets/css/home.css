@@ -106,9 +106,15 @@ html[data-theme="dark"] {
   margin-bottom: 1.35rem;
 }
 
-.page__content .chess-piece {
-  width: 1.2em;
-  vertical-align: -.22em;
+.page__content .interest-icon {
+  display: inline-block;
+  width: 1.25em;
+  text-align: center;
+}
+
+.page__content .interest-icon img {
+  width: 1em;
+  vertical-align: -.14em;
 }
 
 .page__content h2 {
