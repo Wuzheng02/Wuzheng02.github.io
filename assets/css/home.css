@@ -103,6 +103,7 @@ html[data-theme="dark"] {
 .page__content > .research-question:lang(zh) {
   color: var(--home-secondary);
   font-size: .95em;
+  margin-bottom: 1.35rem;
 }
 
 .page__content h2 {
